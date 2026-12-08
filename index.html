@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="ja" class="nojs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
+<title>東京ぽんぽこ本舗（非公式のデザイン提案）</title>
+<meta name="description" content="東京ぽんぽこ本舗の公式サイトの文章と写真をもとにした、非公式のデザイン提案（デモ）です。店とは関係ありません。">
+<meta name="theme-color" content="#fbf8f0">
+<link rel="preload" as="image" href="img/cut.webp" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Old+Mincho:wght@500;700;900&display=swap">
+<script>document.documentElement.className = "js";</script>
+<style>
+:root{
+  --paper:#fbf8f0;--paper2:#f3ecdb;--ink:#231b10;--mut:#6c6152;--rule:#e3d9c4;
+  --yel:#f2d21b;--yelL:#fbf0b4;--brush:#4a3317;--mat:#8cc13a;--matL:#e4efcb;--matD:#38561a;--beni:#d23a6e;
+  --f-mi:"Zen Old Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+  --f-go:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",sans-serif;
+  --hd:64px;--pad:max(20px,4.5vw);--max:1180px;
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:var(--hd)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-go);font-size:16px;line-height:1.95;letter-spacing:.04em;font-feature-settings:"palt" 0;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--brush);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:max(var(--pad),env(safe-area-inset-left));padding-right:max(var(--pad),env(safe-area-inset-right))}
+.mi{font-family:var(--f-mi)}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.32em;color:var(--mut);margin:0 0 .9rem}
+.sec{padding-block:clamp(84px,11vw,150px)}
+.sec-h{margin:0 0 clamp(36px,5vw,64px)}
+.sec-h h2{font-family:var(--f-mi);font-weight:700;font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.35;letter-spacing:.08em;margin:0;text-wrap:balance}
+.sec-h p{margin:.9rem 0 0;color:var(--mut);max-width:34em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.7em;min-height:54px;padding:0 1.7em;border:1px solid var(--ink);background:var(--ink);color:var(--paper);text-decoration:none;font-weight:700;letter-spacing:.12em;font-size:.95rem;cursor:pointer;transition:background .3s,color .3s}
+.btn svg{width:18px;height:18px;flex:none;transition:transform .3s}
+.btn:hover svg.ar{transform:translateX(4px)}
+@media (hover:hover){.btn:hover{background:var(--brush);border-color:var(--brush)}}
+.btn.ln{background:transparent;color:var(--ink)}
+@media (hover:hover){.btn.ln:hover{background:var(--ink);color:var(--paper)}}
+.tlink{display:inline-flex;align-items:center;gap:.5em;font-weight:700;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px}
+.tlink svg{width:15px;height:15px}
+
+/* header */
+.hd{position:fixed;inset:0 0 auto;z-index:50;height:calc(var(--hd) + env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px);background:rgba(251,248,240,.9);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
+.hd.sc{border-bottom-color:var(--rule)}
+.hd-in{height:var(--hd);display:flex;align-items:center;gap:1.2rem;max-width:1440px;margin:0 auto;padding-left:max(var(--pad),env(safe-area-inset-left));padding-right:max(calc(var(--pad) - 10px),env(safe-area-inset-right))}
+.logo{display:flex;flex-direction:column;line-height:1.15;text-decoration:none;margin-right:auto}
+.logo small{font-size:.62rem;letter-spacing:.34em;color:var(--mut);font-weight:700}
+.logo b{font-family:var(--f-mi);font-weight:900;font-size:1.22rem;letter-spacing:.12em}
+.hnav{display:flex;gap:1.6rem;font-size:.86rem;font-weight:500}
+.hnav a{text-decoration:none;position:relative;padding:.3rem 0}
+.hnav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .35s}
+@media (hover:hover){.hnav a:hover::after{transform:scaleX(1);transform-origin:left}}
+.hact{display:flex;align-items:center;gap:.2rem}
+.ibtn{width:44px;height:44px;display:grid;place-items:center;border:0;background:none;text-decoration:none;cursor:pointer;position:relative}
+.ibtn svg{width:22px;height:22px}
+.ibtn .lb{position:absolute;clip:rect(0 0 0 0);width:1px;height:1px;overflow:hidden}
+.hd .tel{display:flex;align-items:center;gap:.45rem;text-decoration:none;font-family:var(--f-mi);font-weight:700;font-size:1.05rem;letter-spacing:.06em;margin-right:.6rem}
+.hd .tel svg{width:18px;height:18px}
+.burger{width:48px;height:48px;padding:0 10px;border:0;background:none;cursor:pointer;display:flex;flex-direction:column;align-items:flex-end;justify-content:center;gap:6px}
+.burger span{display:block;height:2px;width:26px;background:var(--ink);transition:width .4s cubic-bezier(.22,.61,.36,1)}
+.burger span:nth-child(2){width:18px}
+.burger span:nth-child(3){width:10px}
+@media (hover:hover){.burger:hover span{width:26px}}
+@media (max-width:1080px){.hnav{display:none}}
+@media (max-width:620px){.hd .tel{display:none}:root{--hd:58px}.logo b{font-size:1.08rem}}
+
+/* menu */
+.np{position:fixed;inset:0;z-index:60;background:var(--paper);display:grid;grid-template-rows:auto 1fr auto;visibility:hidden;opacity:0;transition:opacity .35s,visibility 0s .35s;overflow-y:auto;overscroll-behavior:contain}
+.np.open{visibility:visible;opacity:1;transition:opacity .35s}
+.np-top{height:calc(var(--hd) + env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px)}
+.np-top .hd-in{height:var(--hd)}
+.np-x{width:48px;height:48px;border:0;background:none;cursor:pointer;position:relative}
+.np-x::before,.np-x::after{content:"";position:absolute;left:11px;right:11px;top:50%;height:2px;background:var(--ink);transform:rotate(45deg)}
+.np-x::after{transform:rotate(-45deg)}
+.np > .wrap{width:100%}
+.np-body{display:grid;gap:clamp(28px,5vw,72px);align-content:start;padding-top:clamp(20px,5vh,60px);padding-bottom:40px}
+@media (min-width:900px){.np-body{grid-template-columns:1.2fr 1fr;align-items:start}}
+.np-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.np-list a{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;padding:1.05rem 0;border-bottom:1px solid var(--rule);text-decoration:none;font-family:var(--f-mi);font-weight:700;font-size:clamp(1.25rem,3vw,1.7rem);letter-spacing:.1em}
+.np-list a small{font-family:var(--f-go);font-size:.72rem;font-weight:500;letter-spacing:.2em;color:var(--mut)}
+.np li{opacity:0;transform:translateY(18px);transition:opacity .3s,transform 0s .35s}
+.np.open li{opacity:1;transform:none;transition:opacity .6s calc(.12s + var(--i) * .05s),transform .7s cubic-bezier(.22,.61,.36,1) calc(.12s + var(--i) * .05s)}
+.np-side{display:grid;gap:1.2rem}
+.np-side .btn{width:100%;justify-content:space-between}
+.np-tel{display:block;text-decoration:none;font-family:var(--f-mi);font-weight:700;font-size:clamp(1.9rem,5vw,2.6rem);letter-spacing:.06em;line-height:1.2}
+.np-tel small{display:block;font-family:var(--f-go);font-size:.78rem;font-weight:500;color:var(--mut);letter-spacing:.12em}
+.np-sub{display:flex;flex-wrap:wrap;gap:.6rem 1.6rem;font-size:.86rem}
+.np-foot{padding-bottom:calc(24px + env(safe-area-inset-bottom,0px));font-size:.74rem;color:var(--mut)}
+
+/* hero */
+.hero{position:relative;padding-top:calc(var(--hd) + env(safe-area-inset-top,0px))}
+.hero-ph{position:relative;overflow:hidden;background:var(--paper2);touch-action:pan-y}
+.hero-track{display:flex;height:100%;will-change:transform}
+.hero-sl{flex:0 0 100%;height:100%;position:relative;overflow:hidden}
+.hero-sl img{width:100%;height:100%;object-fit:cover;object-position:var(--pos,50% 50%)}
+.hero-copy{position:relative;z-index:2}
+.ring{position:absolute;pointer-events:none;overflow:visible}
+.ring path{fill:none;stroke:var(--yel);stroke-linecap:round;stroke-linejoin:round}
+.h1{font-family:var(--f-mi);font-weight:900;font-size:clamp(3.1rem,6.6vw,6.2rem);line-height:1.12;letter-spacing:.06em;margin:0;position:relative;isolation:isolate;width:max-content;max-width:100%}
+.h1 > span{display:block}
+.h1 .ring{z-index:-1;height:2.3em;width:2.3em;left:-.3em;top:50%;translate:0 -50%}
+.hero-lead{margin:1.4rem 0 0;font-size:clamp(.98rem,1.25vw,1.08rem);line-height:2.05;max-width:24em}
+.hero-acts{display:flex;flex-wrap:wrap;gap:.8rem 1.4rem;align-items:center;margin-top:2rem}
+.hero-tel{display:inline-flex;align-items:center;gap:.55rem;text-decoration:none;font-family:var(--f-mi);font-weight:700;font-size:1.3rem;letter-spacing:.06em}
+.hero-tel svg{width:20px;height:20px}
+.hero-prog{position:absolute;z-index:3;left:max(20px,2.4vw);bottom:max(18px,2.4vw);display:flex;align-items:center;gap:10px;color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.18em;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+.hero-prog button{width:42px;height:28px;border:0;padding:0;background:none;cursor:pointer;display:grid;align-items:center}
+.hero-prog button i{display:block;height:2px;background:rgba(255,255,255,.45);position:relative;overflow:hidden;box-shadow:0 0 6px rgba(0,0,0,.18)}
+.hero-prog button i b{position:absolute;inset:0;background:#fff;transform:scaleX(0);transform-origin:left}
+@media (min-width:900px){
+  .hero{display:grid;grid-template-columns:minmax(400px,40%) 1fr;height:100svh;min-height:660px;max-height:1100px}
+  .hero-copy{align-self:center;padding:0 clamp(32px,4vw,72px) 4vh max(var(--pad),env(safe-area-inset-left))}
+  .hero-ph{height:100%}
+}
+@media (max-width:899px){
+  .hero{display:flex;flex-direction:column}
+  .hero-ph{order:-1;height:min(50svh,118vw)}
+  .hero-copy{padding:30px max(var(--pad),env(safe-area-inset-left)) 10px}
+  .h1{font-size:clamp(2.9rem,14vw,3.6rem)}
+}
+
+/* taste */
+.taste .wrap{display:grid;gap:clamp(36px,5vw,80px);align-items:center}
+@media (min-width:900px){.taste .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}}
+.tate{writing-mode:vertical-rl;font-family:var(--f-mi);font-weight:700;font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1.6;letter-spacing:.16em;margin:0;height:max-content}
+.taste-tx p{margin:0 0 1.2em;font-size:clamp(1rem,1.3vw,1.1rem);line-height:2.15}
+.spec{margin:2rem 0 0;padding:0;border-top:1px solid var(--rule);font-size:.88rem}
+.spec div{display:flex;justify-content:space-between;gap:1rem;padding:.7rem 0;border-bottom:1px solid var(--rule)}
+.spec dt{color:var(--mut);white-space:nowrap}
+.spec dd{margin:0;text-align:right}
+.ph{position:relative;overflow:hidden;background:var(--paper2)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.taste .ph{aspect-ratio:3/2}
+.taste-row{display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:clamp(22px,3.5vw,56px);align-items:flex-start}
+@media (max-width:899px){.taste-row .tate{font-size:1.75rem}}
+
+/* two flavours */
+.two{display:grid}
+@media (min-width:900px){.two{grid-template-columns:1fr 1fr}}
+.fl{padding:clamp(64px,8vw,120px) max(var(--pad),env(safe-area-inset-left));display:grid;gap:2rem;align-content:start;position:relative;overflow:hidden}
+.fl.k{background:var(--yelL)}
+.fl.m{background:var(--matL)}
+.fl .tag{display:inline-flex;align-items:center;gap:.6rem;font-size:.8rem;font-weight:700;letter-spacing:.3em}
+.fl .tag i{width:14px;height:14px;border-radius:50%;background:var(--yel);box-shadow:0 0 0 4px rgba(242,210,27,.25)}
+.fl.m .tag i{background:var(--mat);box-shadow:0 0 0 4px rgba(140,193,58,.25)}
+.fl h3{font-family:var(--f-mi);font-weight:700;font-size:clamp(1.45rem,2.6vw,2.1rem);line-height:1.45;letter-spacing:.08em;margin:0;text-wrap:balance}
+.fl p{margin:0;max-width:30em}
+.fl .ph{aspect-ratio:4/3;max-width:560px;width:100%;background:transparent}
+.fl.k .ph img{object-fit:cover}
+.mixband{background:var(--paper);padding-block:clamp(72px,9vw,130px)}
+.mixband .wrap{display:grid;gap:clamp(28px,4vw,64px);align-items:center}
+@media (min-width:900px){.mixband .wrap{grid-template-columns:1.25fr 1fr}}
+.mixband .ph{aspect-ratio:5/4}
+.mixband h3{font-family:var(--f-mi);font-weight:700;font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.5;margin:0 0 1rem;letter-spacing:.08em}
+
+/* shop */
+.shop{background:var(--paper2)}
+.pick{display:grid;gap:clamp(28px,4vw,64px);align-items:start}
+@media (min-width:900px){.pick{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}}
+.pick-ph{position:relative;aspect-ratio:4/3;background:#fff;overflow:hidden}
+.pick-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .5s}
+.pick-ph img.fit-c{object-fit:cover}
+.opt{margin:0 0 1.6rem}
+.opt-l{display:block;font-size:.76rem;font-weight:700;letter-spacing:.28em;color:var(--mut);margin-bottom:.4rem}
+.seg{position:relative;display:flex;border-bottom:1px solid var(--rule)}
+.seg button{flex:1;min-height:52px;padding:.4rem .2rem;border:0;background:none;cursor:pointer;font-weight:700;font-size:clamp(.88rem,1.2vw,1rem);letter-spacing:.06em;color:var(--mut);transition:color .3s;white-space:nowrap}
+.seg button[aria-pressed="true"]{color:var(--ink)}
+.seg .bar{position:absolute;bottom:-1px;left:0;height:3px;background:var(--ink);width:0;transition:transform .5s cubic-bezier(.22,.61,.36,1),width .5s cubic-bezier(.22,.61,.36,1)}
+.pname{font-family:var(--f-mi);font-weight:700;font-size:clamp(1.25rem,2vw,1.5rem);line-height:1.5;margin:2rem 0 .2rem;letter-spacing:.06em}
+.pdesc{margin:0;color:var(--mut);font-size:.92rem}
+.price{margin:.9rem 0 1.2rem;display:flex;align-items:baseline;gap:.35rem;font-family:var(--f-mi)}
+.price b{font-size:clamp(2.8rem,5vw,3.8rem);font-weight:700;line-height:1;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.price span{font-size:1rem}
+.pnote{margin:0 0 .4rem;font-size:.9rem;line-height:1.85}
+.pnote b{font-weight:700}
+.pick .btn{width:100%;margin-top:1.4rem;justify-content:space-between}
+.cartrow{display:flex;flex-wrap:wrap;gap:.8rem 1.8rem;margin-top:1.3rem;font-size:.9rem}
+.more{display:grid;gap:0;margin-top:clamp(64px,8vw,110px);border-top:1px solid var(--ink)}
+.item{display:grid;gap:clamp(22px,3vw,52px);padding-block:clamp(36px,4.5vw,64px);border-bottom:1px solid var(--rule);align-items:center}
+@media (min-width:900px){.item{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr)}.item:nth-child(2) .ph{order:2}}
+.item .ph{aspect-ratio:4/3}
+.item h3{font-family:var(--f-mi);font-weight:700;font-size:clamp(1.4rem,2.4vw,1.9rem);line-height:1.5;margin:0 0 .8rem;letter-spacing:.06em}
+.item p{margin:0 0 1rem;max-width:32em}
+.plist{margin:1.2rem 0 1.4rem;padding:0;border-top:1px solid var(--rule)}
+.plist div{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.62rem 0;border-bottom:1px solid var(--rule)}
+.plist dt{font-size:.92rem}
+.plist dd{margin:0;font-family:var(--f-mi);font-weight:700;font-size:1.15rem;font-variant-numeric:tabular-nums}
+.plist dd small{font-family:var(--f-go);font-size:.72rem;font-weight:500;color:var(--mut);margin-left:.2rem}
+@media (min-width:640px){.plist.cols{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,auto);grid-auto-flow:column;column-gap:2.4rem}}
+
+/* gift */
+.gift-grid{display:grid;gap:0;border-top:1px solid var(--ink)}
+@media (min-width:900px){.gift-grid{grid-template-columns:repeat(3,1fr)}.gift-grid > div + div{border-left:1px solid var(--rule)}}
+.gift-grid > div{padding:clamp(24px,3vw,40px) clamp(0px,2vw,32px);border-bottom:1px solid var(--rule)}
+@media (min-width:900px){.gift-grid > div:first-child{padding-left:0}}
+.gift-grid h3{font-family:var(--f-mi);font-weight:700;font-size:1.35rem;margin:0 0 .7rem;letter-spacing:.1em}
+.gift-grid p{margin:0;font-size:.95rem}
+.bags{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,2vw,28px);margin-top:clamp(40px,5vw,72px)}
+.bags figure{margin:0}
+.bags .ph{aspect-ratio:1;background:#fff}
+.bags .ph img{object-fit:contain}
+.bags figcaption{margin-top:.8rem;font-size:.86rem;line-height:1.6}
+.bags figcaption b{display:block;font-size:.95rem}
+@media (max-width:560px){.bags figcaption{font-size:.76rem}.bags figcaption b{font-size:.84rem}}
+
+/* delivery */
+.deliv{background:var(--ink);color:var(--paper)}
+.deliv .sec-h p,.deliv .mut{color:#bdb3a2}
+.big3{display:grid;gap:0;border-top:1px solid rgba(251,248,240,.3)}
+@media (min-width:760px){.big3{grid-template-columns:repeat(3,1fr)}.big3 > div + div{border-left:1px solid rgba(251,248,240,.18);padding-left:clamp(18px,2.5vw,36px)}}
+.big3 > div{padding:1.6rem 0;border-bottom:1px solid rgba(251,248,240,.18)}
+.big3 b{display:block;font-family:var(--f-mi);font-weight:700;font-size:clamp(2.6rem,5vw,3.8rem);line-height:1.1;font-variant-numeric:tabular-nums;color:var(--yel)}
+.big3 b small{font-size:.4em;margin-left:.15em;color:var(--paper)}
+.big3 .d{display:block;margin-top:.5rem;font-size:.95rem}
+.ship{display:grid;gap:clamp(32px,4vw,72px);margin-top:clamp(56px,7vw,96px)}
+@media (min-width:900px){.ship{grid-template-columns:1fr 1fr}}
+.ship h3{font-family:var(--f-mi);font-weight:700;font-size:1.35rem;margin:0 0 1rem;letter-spacing:.1em}
+.selw{position:relative;margin-bottom:1rem}
+.selw select{appearance:none;-webkit-appearance:none;width:100%;min-height:54px;padding:0 3rem 0 1rem;border:1px solid rgba(251,248,240,.45);background:transparent;color:var(--paper);font:inherit;font-weight:700;font-size:1.05rem;cursor:pointer}
+.selw select option{color:var(--ink)}
+.selw::after{content:"";position:absolute;right:1.2rem;top:50%;width:9px;height:9px;border-right:2px solid var(--paper);border-bottom:2px solid var(--paper);transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.tiers{margin:0;padding:0}
+.tiers div{display:flex;justify-content:space-between;align-items:baseline;padding:.85rem 0;border-bottom:1px solid rgba(251,248,240,.18)}
+.tiers dd{margin:0;font-family:var(--f-mi);font-weight:700;font-size:1.45rem;font-variant-numeric:tabular-nums}
+.tiers dd small{font-family:var(--f-go);font-size:.75rem;font-weight:500;margin-left:.2rem}
+.pays{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;border-top:1px solid rgba(251,248,240,.18)}
+.pays li{padding:.8rem 0;border-bottom:1px solid rgba(251,248,240,.18);font-weight:500}
+.fine{font-size:.82rem;line-height:1.85;margin:1rem 0 0}
+
+/* store */
+.store-top{display:grid;gap:clamp(32px,4vw,72px);align-items:start}
+@media (min-width:900px){.store-top{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}}
+.mosaic{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:clamp(54px,7vw,92px);gap:clamp(6px,.8vw,12px)}
+.mosaic .ph:nth-child(1){grid-column:1/4;grid-row:span 4}
+.mosaic .ph:nth-child(2){grid-column:4/7;grid-row:span 2}
+.mosaic .ph:nth-child(3){grid-column:4/7;grid-row:span 2}
+.mosaic .ph:nth-child(4){grid-column:1/3;grid-row:span 3}
+.mosaic .ph:nth-child(5){grid-column:3/5;grid-row:span 3}
+.mosaic .ph:nth-child(6){grid-column:5/7;grid-row:span 3}
+.addr{font-style:normal;margin:1.6rem 0 0;line-height:1.9}
+.addr b{font-family:var(--f-mi);font-size:1.15rem}
+.map{position:relative;aspect-ratio:16/10;background:var(--paper2);margin-top:1.6rem}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.shops{margin-top:clamp(56px,7vw,96px)}
+.shops h3{font-family:var(--f-mi);font-weight:700;font-size:1.35rem;margin:0 0 1rem;letter-spacing:.1em}
+.shops ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+@media (min-width:760px){.shops ul{display:grid;grid-template-columns:1fr 1fr;column-gap:3rem}}
+.shops li{display:flex;justify-content:space-between;gap:1rem;padding:.95rem 0;border-bottom:1px solid var(--rule)}
+.shops li span{color:var(--mut);font-size:.84rem;white-space:nowrap}
+
+/* news & company */
+.news{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.news li{display:grid;grid-template-columns:7.5em 1fr;gap:1rem;padding:1.15rem 0;border-bottom:1px solid var(--rule)}
+.news time{font-family:var(--f-mi);font-weight:700;font-variant-numeric:tabular-nums}
+@media (max-width:560px){.news li{grid-template-columns:1fr;gap:.1rem}}
+.co{display:grid;gap:clamp(40px,5vw,80px)}
+@media (min-width:900px){.co{grid-template-columns:1fr 1fr}}
+.codl{margin:0;border-top:1px solid var(--ink)}
+.codl div{display:grid;grid-template-columns:7em 1fr;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--rule)}
+.codl dt{color:var(--mut);font-size:.88rem}
+.codl dd{margin:0}
+.contact{display:grid;gap:1.1rem;align-content:start}
+.contact .big{font-family:var(--f-mi);font-weight:700;font-size:clamp(2.2rem,4.6vw,3.2rem);line-height:1.15;letter-spacing:.04em;text-decoration:none}
+.contact .btn{justify-content:space-between}
+
+/* footer */
+.ft{background:var(--paper2);padding-block:56px calc(40px + env(safe-area-inset-bottom,0px));font-size:.82rem;color:var(--mut)}
+.ft .logo{margin:0 0 1.4rem;color:var(--ink)}
+.ft-links{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;margin-bottom:1.6rem}
+.ft p{margin:0 0 .6rem;max-width:56em}
+
+/* motion: things start hidden only when the script runs */
+.js [data-rv]{opacity:0}
+@media (prefers-reduced-motion:reduce){.js [data-rv]{opacity:1}}
+.ch{display:inline-block}
+</style>
+</head>
+<body>
+<header class="hd" id="hd">
+  <div class="hd-in">
+    <a class="logo" href="#top" aria-label="東京ぽんぽこ本舗 トップへ"><small>東京名菓</small><b>東京ぽんぽこ本舗</b></a>
+    <nav class="hnav" aria-label="ページ内">
+      <a href="#taste">ぽんぽこおやじ</a><a href="#shop">商品</a><a href="#gift">贈りもの</a><a href="#delivery">お届け</a><a href="#store">工場直売</a><a href="#company">会社情報</a>
+    </nav>
+    <div class="hact">
+      <a class="tel" href="tel:0429470008"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 3.5h3.2l1.6 4.3-2.1 1.5a12 12 0 0 0 7 7l1.5-2.1 4.3 1.6v3.2A2 2 0 0 1 18.4 21 16.4 16.4 0 0 1 3 5.6a2 2 0 0 1 2-2.1z"/></svg>04-2947-0008</a>
+      <a class="ibtn" href="https://www.ponpoko.co.jp/CART/cart.php" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 4h2.2l2.2 11h10.4l2-8H6.3"/><circle cx="9" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/></svg><span class="lb">カートを見る</span></a>
+      <button class="burger" id="burger" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="np"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-label="ぽんぽこおやじ">
+    <div class="hero-copy">
+      <p class="eyebrow" data-rv>東京名菓</p>
+      <h1 class="h1"><svg class="ring" id="heroRing" viewBox="0 0 300 300" aria-hidden="true"><path d="M182 40c58 14 92 66 80 124-12 60-70 98-130 88-62-10-100-66-90-124 9-52 58-90 112-86" stroke-width="12"/></svg><span data-split>ぽんぽこ</span><span data-split>おやじ</span></h1>
+      <p class="hero-lead" data-rv>甘みを抑えた黄身餡と、ふっくらと柔らかなカステラ皮。愛嬌のあるタヌキの形をした、楽しくて美味しいお饅頭です。</p>
+      <div class="hero-acts" data-rv>
+        <a class="btn" href="#shop">箱を選ぶ<svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        <a class="hero-tel" href="tel:0429470008"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 3.5h3.2l1.6 4.3-2.1 1.5a12 12 0 0 0 7 7l1.5-2.1 4.3 1.6v3.2A2 2 0 0 1 18.4 21 16.4 16.4 0 0 1 3 5.6a2 2 0 0 1 2-2.1z"/></svg>04-2947-0008</a>
+      </div>
+    </div>
+    <div class="hero-ph" id="heroPh" aria-roledescription="カルーセル" aria-label="商品の写真">
+      <div class="hero-track" id="heroTrack">
+        <div class="hero-sl" style="--pos:50% 58%"><img src="img/cut.webp" width="2400" height="1600" alt="ぽんぽこおやじの断面。黄身餡と抹茶餡" fetchpriority="high"></div>
+        <div class="hero-sl" style="--pos:50% 50%"><img src="img/mix16.webp" width="2200" height="1760" alt="ぽんぽこおやじ狭山茶まっちゃみっくす 16個入りの化粧箱" loading="lazy"></div>
+        <div class="hero-sl" style="--pos:50% 50%"><img src="img/kohaku.webp" width="2200" height="1706" alt="紅白個包装のぽんぽこおやじ" loading="lazy"></div>
+      </div>
+      <div class="hero-prog" id="heroProg"><span id="heroNo">01</span><button type="button" aria-label="1枚目"><i><b></b></i></button><button type="button" aria-label="2枚目"><i><b></b></i></button><button type="button" aria-label="3枚目"><i><b></b></i></button></div>
+    </div>
+  </section>
+
+  <section class="sec taste" id="taste" aria-label="ぽんぽこおやじ">
+    <div class="wrap">
+      <div class="taste-row">
+        <h2 class="tate" data-split>とろけるような<br>味わい</h2>
+        <div class="taste-tx" data-rv>
+          <p>甘みを抑えた黄身餡と、ふっくらと柔らかなカステラ皮が調和して、とろけるような味わいに仕上げました。</p>
+          <p>愛嬌のあるタヌキの形をした、楽しくて美味しいお饅頭です。</p>
+          <dl class="spec">
+            <div><dt>重さ</dt><dd>1個あたり約30g</dd></div>
+            <div><dt>賞味期限</dt><dd>脱酸素剤50日（開封後5日から6日）</dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="ph" data-rv="ph"><img src="img/cut1.webp" width="1517" height="1073" alt="割ったぽんぽこおやじ。中は黄身餡と抹茶餡" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section class="two" aria-label="二つの味">
+    <div class="fl k">
+      <span class="tag" data-rv><i></i>黄身餡</span>
+      <h3 data-rv>東京名菓<br>ぽんぽこおやじ</h3>
+      <p data-rv>甘みを抑えた黄身餡と、ふっくらと柔らかなカステラ皮。専用の化粧箱にお入れし、黄色の包装紙で包んでお届けします。</p>
+      <div class="ph" data-rv="ph"><img src="img/kimi12.webp" width="640" height="480" alt="ぽんぽこおやじ 12個入りの化粧箱" loading="lazy"></div>
+    </div>
+    <div class="fl m">
+      <span class="tag" data-rv><i></i>抹茶餡</span>
+      <h3 data-rv>名菓 ぽんぽこおやじ<br>狭山茶まっちゃ</h3>
+      <p data-rv>昔ながらの「ぽんぽこおやじ」に、抹茶を練りこんで作り上げました。使用する抹茶は地元所沢市産の「狭山茶」。皮と餡に練りこむことで、豊かなお茶の香りが楽しめます。</p>
+      <div class="ph" data-rv="ph"><img src="img/mattya12.webp" width="1600" height="1267" alt="ぽんぽこおやじ狭山茶まっちゃ 12個入りの化粧箱" loading="lazy"></div>
+    </div>
+  </section>
+  <section class="mixband" aria-label="みっくす">
+    <div class="wrap">
+      <div class="ph" data-rv="ph"><img src="img/mix12.webp" width="1600" height="1253" alt="黄身餡と抹茶餡が並んだ、みっくす 12個入り" loading="lazy"></div>
+      <div>
+        <p class="eyebrow" data-rv>みっくす</p>
+        <h3 data-rv>一度で２つの味が<br>楽しめる、待望の一品</h3>
+        <p data-rv>黄身餡の「ぽんぽこおやじ」と、抹茶餡の「ぽんぽこおやじ狭山茶まっちゃ」を半分ずつ詰め合わせました。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec shop" id="shop" aria-label="商品">
+    <div class="wrap">
+      <div class="sec-h"><p class="eyebrow" data-rv>オンラインショップ</p><h2 data-split>箱を選ぶ</h2></div>
+      <div class="pick" id="pick">
+        <div class="pick-ph" data-rv="ph"><img id="pkA" src="img/kimi8.webp" alt="ぽんぽこおやじ 8個入りの化粧箱"><img id="pkB" alt="" style="opacity:0"></div>
+        <div data-rv>
+          <div class="opt"><span class="opt-l" id="olF">味</span>
+            <div class="seg" role="group" aria-labelledby="olF" id="segF"><button type="button" data-v="kimi" aria-pressed="true">黄身餡</button><button type="button" data-v="mattya" aria-pressed="false">狭山茶まっちゃ</button><button type="button" data-v="mix" aria-pressed="false">みっくす</button><i class="bar"></i></div>
+          </div>
+          <div class="opt"><span class="opt-l" id="olN">入り数</span>
+            <div class="seg" role="group" aria-labelledby="olN" id="segN"><button type="button" data-v="8" aria-pressed="true">8個</button><button type="button" data-v="12" aria-pressed="false">12個</button><button type="button" data-v="16" aria-pressed="false">16個</button><i class="bar"></i></div>
+          </div>
+          <p class="pname" id="pkName">東京名菓 ぽんぽこおやじ</p>
+          <p class="pdesc" id="pkDesc">黄身餡 8個入り・化粧箱</p>
+          <p class="price" aria-live="polite"><b id="pkPrice">1,000</b><span>円（税込）</span></p>
+          <p class="pnote" id="pkWrap">専用の化粧箱にお入れし、黄色の包装紙で包んでお届けします。</p>
+          <p class="pnote" id="pkBag"><b>手提げ袋</b>　手提げビニール袋・紙袋（小）・紙袋（大）から1枚無料</p>
+          <a class="btn" id="pkGo" href="https://www.ponpoko.co.jp/SHOP/ponpoko_kimi.html" target="_blank" rel="noopener">この箱を購入する<svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          <div class="cartrow"><a class="tlink" href="https://www.ponpoko.co.jp/CART/cart.php" target="_blank" rel="noopener">カートを見る</a><a class="tlink" href="https://www.ponpoko.co.jp/CART/login.php" target="_blank" rel="noopener">マイページにログイン</a></div>
+        </div>
+      </div>
+
+      <div class="more">
+        <div class="item">
+          <div class="ph" data-rv="ph"><img src="img/kohaku8.webp" width="1600" height="1200" alt="紅白個包装のぽんぽこおやじ 8個入り" loading="lazy"></div>
+          <div class="plwrap">
+            <p class="eyebrow" data-rv>お祝いに</p>
+            <h3 data-rv>【紅白個包装】ぽんぽこおやじ</h3>
+            <p data-rv>紅白個包装のぽんぽこおやじです。お祝いごとにぜひご利用ください。黄身餡のみ、抹茶餡のみ、みっくすの３種類からお選びいただけます。</p>
+            <dl class="plist cols">
+              <div><dt>簡易箱 2個入り</dt><dd data-yen="320">320<small>円</small></dd></div>
+              <div><dt>簡易箱 4個入り</dt><dd data-yen="520">520<small>円</small></dd></div>
+              <div><dt>簡易箱 6個入り</dt><dd data-yen="770">770<small>円</small></dd></div>
+              <div><dt>8個入り</dt><dd data-yen="1050">1,050<small>円</small></dd></div>
+              <div><dt>12個入り</dt><dd data-yen="1550">1,550<small>円</small></dd></div>
+              <div><dt>16個入り</dt><dd data-yen="2050">2,050<small>円</small></dd></div>
+            </dl>
+            <a class="tlink" href="https://www.ponpoko.co.jp/SHOP/ponpoko_ko-haku.html" target="_blank" rel="noopener" data-rv>紅白個包装を購入する<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+        <div class="item">
+          <div class="ph" data-rv="ph"><img src="img/cookietable.webp" width="1829" height="1229" alt="ベイクドクッキー" loading="lazy"></div>
+          <div class="plwrap">
+            <p class="eyebrow" data-rv>焼き菓子</p>
+            <h3 data-rv>ベイクドクッキー</h3>
+            <p data-rv>中山製菓株式会社が昭和28年から製造を続ける名菓「ロシアケーキ」。素朴で見た目が華やかなロシアケーキは「ベイクドクッキー」と名を変え、今も愛され続けています。紅茶やコーヒーとの相性も抜群です。</p>
+            <dl class="plist">
+              <div><dt>【プチギフト】6枚入り</dt><dd data-yen="648">648<small>円</small></dd></div>
+              <div><dt>12枚入り</dt><dd data-yen="1200">1,200<small>円</small></dd></div>
+            </dl>
+            <a class="tlink" href="https://www.ponpoko.co.jp/SHOP/378420/list.html" target="_blank" rel="noopener" data-rv>ベイクドクッキーを購入する<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="gift" aria-label="贈りもの">
+    <div class="wrap">
+      <div class="sec-h"><p class="eyebrow" data-rv>東京みやげ・御贈答品に</p><h2 data-split>贈りものに</h2></div>
+      <div class="gift-grid">
+        <div data-rv><h3>のし</h3><p>のしをおかけできます。季節やイベントに合わせたデザインのしは無料です。表書きや水引の結び方（結び切り・蝶結び）もご指定いただけます。</p></div>
+        <div data-rv><h3>手提げ袋</h3><p>1商品につき1枚、無料でお付けします。箱の大きさに合わせて、ご注文時にお選びください。</p></div>
+        <div data-rv><h3>納品書・領収書</h3><p>ご希望の方はご注文時にお選びください。東京ぽんぽこ本舗は、インボイス制度に対応しております。</p></div>
+      </div>
+      <div class="bags">
+        <figure data-rv><div class="ph"><img src="img/vinyl.webp" width="1000" height="1080" alt="手提げビニール袋" loading="lazy"></div><figcaption><b>手提げビニール袋</b>8個入まで</figcaption></figure>
+        <figure data-rv><div class="ph"><img src="img/bagsmall.webp" width="1000" height="750" alt="紙袋（小）" loading="lazy"></div><figcaption><b>紙袋（小）</b>12個入まで</figcaption></figure>
+        <figure data-rv><div class="ph"><img src="img/bagbig.webp" width="1000" height="952" alt="紙袋（大）" loading="lazy"></div><figcaption><b>紙袋（大）</b>8・12・16個入に</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec deliv" id="delivery" aria-label="お届け">
+    <div class="wrap">
+      <div class="sec-h"><p class="eyebrow mut" data-rv>送料・お支払い</p><h2 data-split>お届けについて</h2></div>
+      <div class="big3">
+        <div data-rv><b><span data-num="3">3</span><small>営業日以内</small></b><span class="d">在庫がある商品は、ご注文から3営業日以内に発送します。</span></div>
+        <div data-rv><b><span data-num="10000">10,000</span><small>円以上</small></b><span class="d">一配送あたりの商品合計がこの金額以上なら、送料無料でお届けします。</span></div>
+        <div data-rv><b>日本国内</b><span class="d">配送は日本国内のみです。離島へは別途送料を頂戴します。</span></div>
+      </div>
+      <div class="ship">
+        <div data-rv>
+          <h3>送料</h3>
+          <div class="selw"><label class="mut" for="pref" style="display:block;font-size:.8rem;margin-bottom:.4rem">お届け先</label><select id="pref"></select></div>
+          <dl class="tiers" id="tiers">
+            <div><dt>1,500g未満</dt><dd><span>656</span><small>円</small></dd></div>
+            <div><dt>3,500g未満</dt><dd><span>872</span><small>円</small></dd></div>
+            <div><dt>3,500g以上</dt><dd><span>1,304</span><small>円</small></dd></div>
+          </dl>
+        </div>
+        <div data-rv>
+          <h3>お支払い方法</h3>
+          <ul class="pays"><li>クレジットカード</li><li>代金引換</li><li>後払い</li><li>PayPay</li><li>楽天ペイ</li><li>楽天銀行決済</li></ul>
+          <p class="fine mut">銀行振込・郵便振替もご利用いただけます。お気軽にお問い合わせください。代金引換の手数料は、商品代金10,000円未満で324円、30,000円未満で432円です。消費税はすべて商品代金に含んで表示しています。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="store" aria-label="工場直売">
+    <div class="wrap">
+      <div class="sec-h"><p class="eyebrow" data-rv>本社・工場</p><h2 data-split>工場直売</h2></div>
+      <div class="store-top">
+        <div>
+          <div data-rv>
+            <p style="margin:0">埼玉県所沢市の営業所です。西武池袋線 狭山ヶ丘駅 西口からすぐの所にあります。こちらでは直売しており、ご好評いただいております。</p>
+            <address class="addr"><b>株式会社東京ぽんぽこ本舗</b><br>〒359-1161 埼玉県所沢市狭山ヶ丘1-3005-29<br>TEL <a href="tel:0429470008">04-2947-0008</a>　FAX 04-2947-0007</address>
+            <p class="fine mut" style="margin-top:.8rem">定休日は、営業所・オンラインショップともにお休みします。</p>
+          </div>
+          <div class="map" id="map" data-rv data-src="https://maps.google.com/maps?q=%E5%9F%BC%E7%8E%89%E7%9C%8C%E6%89%80%E6%B2%A2%E5%B8%82%E7%8B%AD%E5%B1%B1%E3%83%B6%E4%B8%981-3005-29&amp;hl=ja&amp;z=17&amp;output=embed"></div>
+          <p style="margin-top:1rem" data-rv><a class="tlink" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%9F%BC%E7%8E%89%E7%9C%8C%E6%89%80%E6%B2%A2%E5%B8%82%E7%8B%AD%E5%B1%B1%E3%83%B6%E4%B8%981-3005-29" target="_blank" rel="noopener">Google マップで開く<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></p>
+        </div>
+        <div class="mosaic">
+          <div class="ph" data-rv="ph"><img src="img/seizou4.webp" width="270" height="410" alt="製造の様子" loading="lazy"></div>
+          <div class="ph" data-rv="ph"><img src="img/seizou1.webp" width="400" height="230" alt="焼き上がりを並べる様子" loading="lazy"></div>
+          <div class="ph" data-rv="ph"><img src="img/konpou1.webp" width="500" height="330" alt="包装の様子" loading="lazy"></div>
+          <div class="ph" data-rv="ph"><img src="img/gaikan.webp" width="267" height="380" alt="工場・営業所の外観" loading="lazy"></div>
+          <div class="ph" data-rv="ph"><img src="img/seizou2.webp" width="270" height="340" alt="焼き上がったぽんぽこおやじ" loading="lazy"></div>
+          <div class="ph" data-rv="ph"><img src="img/seizou3.webp" width="230" height="330" alt="製造の様子" loading="lazy"></div>
+        </div>
+      </div>
+      <div class="shops">
+        <h3 data-rv>販売店</h3>
+        <ul data-rv>
+          <li>狭山PA（外回り）<span>圏央道</span></li>
+          <li>Pasar 守谷（下り線）「旬撰倶楽部」<span>常磐自動車道</span></li>
+          <li>谷田部東PA（下り線）<span>常磐自動車道</span></li>
+          <li>Pasar 羽生（下り線）「旬撰倶楽部」<span>東北自動車道</span></li>
+          <li>所沢観光情報物産館 YOT-TOKO<span>所沢</span></li>
+          <li>製造工場直売<span>狭山ヶ丘</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="news" aria-label="お知らせ" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-h"><h2 data-split>お知らせ</h2></div>
+      <ul class="news" data-rv>
+        <li><time datetime="2024-03-12">2024.03.12</time><span>新商品の追加をいたしました。</span></li>
+        <li><time datetime="2024-03-01">2024.03.01</time><span>「ぽんぽこおやじ」全商品の価格を改定しました（約5％）。</span></li>
+        <li><time datetime="2023-12-20">2023.12.20</time><span>新商品の追加をいたしました。</span></li>
+        <li><time datetime="2023-12-19">2023.12.19</time><span>今年も福袋の販売をいたします。</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" id="company" aria-label="会社情報" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-h"><h2 data-split>会社情報</h2></div>
+      <div class="co">
+        <dl class="codl" data-rv>
+          <div><dt>社名</dt><dd>株式会社東京ぽんぽこ本舗</dd></div>
+          <div><dt>本社・工場</dt><dd>〒359-1161<br>埼玉県所沢市狭山ヶ丘1-3005-29</dd></div>
+          <div><dt>電話</dt><dd><a href="tel:0429470008">04-2947-0008</a></dd></div>
+          <div><dt>FAX</dt><dd>04-2947-0007</dd></div>
+          <div><dt>メール</dt><dd><a href="mailto:shop@ponpoko.co.jp">shop@ponpoko.co.jp</a></dd></div>
+          <div><dt>取扱商品</dt><dd>菓子・焼菓子</dd></div>
+        </dl>
+        <div class="contact" data-rv>
+          <p class="eyebrow" style="margin:0">お電話でのご注文・お問い合わせ</p>
+          <a class="big" href="tel:0429470008">04-2947-0008</a>
+          <a class="btn ln" href="https://www.ponpoko.co.jp/FORM/contact.cgi" target="_blank" rel="noopener">お問い合わせフォーム<svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          <a class="btn ln" href="https://www.ponpoko.co.jp/hpgen/HPB/shop/shoppinguide.html" target="_blank" rel="noopener">ご利用案内<svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <a class="logo" href="#top"><small>東京名菓</small><b>東京ぽんぽこ本舗</b></a>
+    <div class="ft-links"><a href="https://www.ponpoko.co.jp/hpgen/HPB/shop/business.html" target="_blank" rel="noopener">特定商取引法に関する表示</a><a href="https://www.ponpoko.co.jp/hpgen/HPB/shop/policy.html" target="_blank" rel="noopener">個人情報の取り扱いについて</a><a href="https://www.ponpoko.co.jp/hpgen/HPB/shop/shoppinguide.html" target="_blank" rel="noopener">ご利用案内</a></div>
+    <p>このページは非公式のデザイン提案（デモ）です。株式会社東京ぽんぽこ本舗とは関係ありません。</p>
+    <p>文章・写真・価格は、公式サイト（https://www.ponpoko.co.jp/）で2026年12月8日に確認したものです。ご購入・お問い合わせは公式サイトでどうぞ。</p>
+  </div>
+</footer>
+
+<div class="np" id="np" role="dialog" aria-modal="true" aria-label="メニュー" data-lenis-prevent>
+  <div class="np-top"><div class="hd-in"><a class="logo" href="#top"><small>東京名菓</small><b>東京ぽんぽこ本舗</b></a><button class="np-x" id="npX" type="button" aria-label="メニューを閉じる"></button></div></div>
+  <div class="wrap np-body">
+    <ul class="np-list">
+      <li style="--i:0"><a href="#taste">ぽんぽこおやじ<small>味わい</small></a></li>
+      <li style="--i:1"><a href="#shop">商品<small>箱を選ぶ</small></a></li>
+      <li style="--i:2"><a href="#gift">贈りもの<small>のし・手提げ袋</small></a></li>
+      <li style="--i:3"><a href="#delivery">お届け<small>送料・お支払い</small></a></li>
+      <li style="--i:4"><a href="#store">工場直売<small>狭山ヶ丘</small></a></li>
+      <li style="--i:5"><a href="#news">お知らせ</a></li>
+      <li style="--i:6"><a href="#company">会社情報</a></li>
+    </ul>
+    <div class="np-side">
+      <a class="np-tel" href="tel:0429470008"><small>お電話</small>04-2947-0008</a>
+      <a class="btn" href="https://www.ponpoko.co.jp/CART/cart.php" target="_blank" rel="noopener">カートを見る<svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      <a class="btn ln" href="https://www.ponpoko.co.jp/CART/login.php" target="_blank" rel="noopener">マイページにログイン<svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      <a class="btn ln" href="https://www.ponpoko.co.jp/FORM/contact.cgi" target="_blank" rel="noopener">お問い合わせ<svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+  <div class="wrap np-foot">非公式のデザイン提案（デモ）</div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+(function(){
+  "use strict";
+  var G = window.gsap, reduce = matchMedia("(prefers-reduced-motion: reduce)").matches, MOB = matchMedia("(max-width:760px)").matches;
+  var $ = function(s, r){ return (r || document).querySelector(s); }, $$ = function(s, r){ return [].slice.call((r || document).querySelectorAll(s)); };
+  var yen = function(n){ return Math.round(n).toLocaleString("en-US"); };
+  var hd = $("#hd"), lenis = null;
+
+  /* smooth scroll; turning the wheel the other way eases round instead of stopping dead */
+  if (G && window.Lenis && !reduce){
+    lenis = new Lenis({lerp: .14, smoothWheel: true});
+    var lastDir = 0;
+    addEventListener("wheel", function(e){
+      var d = e.deltaY > 0 ? 1 : e.deltaY < 0 ? -1 : 0;
+      if (d && lastDir && d !== lastDir) lenis.targetScroll = lenis.animatedScroll + (lenis.velocity || 0) * 2;
+      if (d) lastDir = d;
+    }, {passive: true, capture: true});
+    lenis.on("scroll", tick);
+    G.ticker.add(function(t){ lenis.raf(t * 1000); });
+    G.ticker.lagSmoothing(0);
+  }
+  addEventListener("scroll", tick, {passive: true});
+  addEventListener("resize", tick);
+
+  /* menu */
+  var np = $("#np"), burger = $("#burger");
+  function openMenu(){ np.classList.add("open"); burger.setAttribute("aria-expanded", "true"); if (lenis) lenis.stop(); document.documentElement.style.overflow = "hidden"; setTimeout(function(){ $("#npX").focus(); }, 50); }
+  function closeMenu(){ if (!np.classList.contains("open")) return; np.classList.remove("open"); burger.setAttribute("aria-expanded", "false"); if (lenis) lenis.start(); document.documentElement.style.overflow = ""; burger.focus({preventScroll: true}); }
+  burger.addEventListener("click", openMenu);
+  $("#npX").addEventListener("click", closeMenu);
+  addEventListener("keydown", function(e){ if (e.key === "Escape") closeMenu(); });
+
+  $$('a[href^="#"]').forEach(function(a){
+    a.addEventListener("click", function(e){
+      var id = a.getAttribute("href"), el = id.length > 1 && id !== "#top" ? $(id) : null;
+      if (id !== "#top" && !el) return;
+      e.preventDefault();
+      var wasOpen = np.classList.contains("open"); closeMenu();
+      var off = -hd.offsetHeight + 1;
+      setTimeout(function(){
+        if (lenis) lenis.scrollTo(el || 0, {offset: el ? off : 0, duration: 1.1});
+        else scrollTo({top: el ? el.getBoundingClientRect().top + scrollY + off : 0, behavior: reduce ? "auto" : "smooth"});
+      }, wasOpen ? 120 : 0);
+    });
+  });
+
+  /* split headings into letters */
+  $$("[data-split]").forEach(function(h){
+    (function walk(n){
+      [].slice.call(n.childNodes).forEach(function(c){
+        if (c.nodeType === 3){
+          var f = document.createDocumentFragment();
+          c.textContent.split("").forEach(function(ch){ var s = document.createElement("span"); s.className = "ch"; s.textContent = ch; f.appendChild(s); });
+          n.replaceChild(f, c);
+        } else if (c.nodeType === 1 && c.tagName !== "BR") walk(c);
+      });
+    })(h);
+    h.setAttribute("aria-label", h.textContent);
+  });
+
+  /* one-way motion: plays by itself once the top of the thing comes up past the line while scrolling down,
+     never runs backwards, and is set back only after the thing has gone off the bottom of the screen */
+  var items = [];
+  function oneWay(el, tl, line, onStart){ tl.pause(0); items.push({el: el, tl: tl, line: line || .88, on: false, start: onStart}); }
+  function tick(){
+    var vh = innerHeight;
+    for (var i = 0; i < items.length; i++){
+      var it = items[i], top = it.el.getBoundingClientRect().top;
+      if (!it.on && top < vh * it.line){ it.on = true; it.tl.restart(true); if (it.start) it.start(); }
+      else if (it.on && top > vh + 40){ it.on = false; it.tl.pause(0); }
+    }
+    hd.classList.toggle("sc", scrollY > 8);
+  }
+
+  if (G && !reduce){
+    var KY = MOB ? .55 : 1;
+    // headings: letters rise one after another
+    $$("[data-split]").forEach(function(h){
+      var vert = h.classList.contains("tate");
+      oneWay(h, G.timeline().fromTo(h.querySelectorAll(".ch"), vert ? {x: 0, y: -24, opacity: 0} : {y: "0.55em", opacity: 0}, {x: 0, y: 0, opacity: 1, duration: .9, ease: "power3.out", stagger: .045}), .9);
+    });
+    // blocks: rise into place; photos open from the bottom while settling
+    $$("[data-rv]").forEach(function(el){
+      var k = el.getAttribute("data-rv"), tl = G.timeline();
+      if (k === "ph"){
+        var im = el.querySelector("img");
+        tl.fromTo(el, {opacity: 1, clipPath: "inset(100% 0% 0% 0%)"}, {clipPath: "inset(0% 0% 0% 0%)", duration: 1.25, ease: "power3.inOut"}, 0);
+        if (im) tl.fromTo(im, {scale: 1.18}, {scale: 1, duration: 1.7, ease: "power3.out"}, 0);
+      } else {
+        tl.fromTo(el, {opacity: 0, y: 46 * KY}, {opacity: 1, y: 0, duration: 1, ease: "power3.out"});
+      }
+      oneWay(el, tl, .9);
+    });
+    // stagger neighbours that come in together
+    [".gift-grid", ".bags", ".big3", ".mosaic"].forEach(function(sel){
+      var box = $(sel); if (!box) return;
+      items.forEach(function(it){ if (it.el.parentNode === box){ var n = [].indexOf.call(box.children, it.el); it.tl.delay(n * (MOB ? .08 : .14)); } });
+    });
+    // price lists: rows come in and the amounts count up
+    $$(".plist").forEach(function(dl){
+      var tl = G.timeline();
+      $$("div", dl).forEach(function(row, i){
+        var dd = $("dd", row), to = +dd.getAttribute("data-yen"), o = {v: 0}, sm = dd.querySelector("small").outerHTML;
+        tl.fromTo(row, {opacity: 0, y: 18}, {opacity: 1, y: 0, duration: .55, ease: "power2.out"}, i * .08)
+          .fromTo(o, {v: 0}, {v: to, duration: 1.1, ease: "power2.out", onUpdate: function(){ dd.innerHTML = yen(o.v >= to ? to : Math.round(o.v / 10) * 10) + sm; }}, i * .08);
+      });
+      oneWay(dl, tl, .9);
+    });
+    $$("[data-num]").forEach(function(s){
+      var to = +s.getAttribute("data-num"), o = {v: 0};
+      oneWay(s, G.timeline().fromTo(o, {v: 0}, {v: to, duration: 1.4, ease: "power2.out", onUpdate: function(){ s.textContent = yen(to > 100 ? Math.round(o.v / 100) * 100 : o.v); }}), .9);
+    });
+    // the brush circle behind the name is drawn once the page opens
+    var rp = $("#heroRing path"), L = rp.getTotalLength();
+    G.fromTo(rp, {strokeDasharray: L, strokeDashoffset: L}, {strokeDashoffset: 0, duration: 1.6, delay: .35, ease: "power2.inOut"});
+  } else {
+    $$("[data-rv]").forEach(function(el){ el.style.opacity = 1; });
+  }
+
+  /* map loads only when the shop part is reached */
+  var map = $("#map"), mapOn = false;
+  function loadMap(){ if (mapOn) return; mapOn = true; var f = document.createElement("iframe"); f.title = "東京ぽんぽこ本舗の地図"; f.loading = "lazy"; f.referrerPolicy = "no-referrer-when-downgrade"; f.src = map.getAttribute("data-src"); map.appendChild(f); }
+  if ("IntersectionObserver" in window){ new IntersectionObserver(function(es, io){ if (es[0].isIntersecting){ loadMap(); io.disconnect(); } }, {rootMargin: "600px 0px"}).observe(map); } else loadMap();
+
+  /* hero: the photos slide sideways by themselves */
+  (function(){
+    var track = $("#heroTrack"), ph = $("#heroPh"), btns = $$("#heroProg button"), no = $("#heroNo"), n = btns.length, cur = 0, run = null, fill = null;
+    track.appendChild(track.children[0].cloneNode(true));
+    var clone = track.lastElementChild.querySelector("img"); clone.alt = ""; clone.removeAttribute("fetchpriority"); track.lastElementChild.setAttribute("aria-hidden", "true");
+    var slides = $$(".hero-sl", track), D = 6;
+    function bars(){ btns.forEach(function(b, i){ var f = $("b", b); if (G) G.set(f, {scaleX: i < cur ? 1 : 0}); else f.style.transform = "scaleX(" + (i < cur ? 1 : 0) + ")"; b.setAttribute("aria-current", i === cur ? "true" : "false"); }); no.textContent = "0" + (cur + 1); }
+    function go(i, quick){
+      if (!G){ cur = (i + n) % n; track.style.transform = "translateX(" + (-100 * cur) + "%)"; bars(); return; }
+      if (fill) fill.kill(); if (run) run.kill();
+      var target = i, wrap = false;
+      if (i >= n){ target = n; wrap = true; } else if (i < 0){ G.set(track, {xPercent: -100 * n}); target = n - 1; }
+      var img = slides[target].querySelector("img");
+      G.fromTo(img, {scale: 1.12}, {scale: 1, duration: D + 1.4, ease: "none", overwrite: true});
+      run = G.to(track, {xPercent: -100 * target, duration: quick || reduce ? 0 : 1.25, ease: "power3.inOut", onComplete: function(){ if (wrap) G.set(track, {xPercent: 0}); }});
+      cur = wrap ? 0 : target;
+      bars();
+      if (!reduce) fill = G.fromTo($("b", btns[cur]), {scaleX: 0}, {scaleX: 1, duration: D, ease: "none", delay: quick ? 0 : .6, onComplete: function(){ go(cur + 1); }});
+    }
+    btns.forEach(function(b, i){ b.addEventListener("click", function(){ go(i); }); });
+    var sx = null, sy = 0;
+    ph.addEventListener("touchstart", function(e){ sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, {passive: true});
+    ph.addEventListener("touchend", function(e){ if (sx === null) return; var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy; sx = null; if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) go(cur + (dx < 0 ? 1 : -1)); }, {passive: true});
+    go(0, true);
+  })();
+
+  /* choosing a box */
+  (function(){
+    var F = {
+      kimi: {name: "東京名菓 ぽんぽこおやじ", url: "https://www.ponpoko.co.jp/SHOP/ponpoko_kimi.html", img: {8: "kimi8", 12: "kimi12", 16: "kimi16"}, cover: false,
+             desc: function(n){ return "黄身餡 " + n + "個入り・化粧箱"; }, wrap: function(){ return "専用の化粧箱にお入れし、黄色の包装紙で包んでお届けします。"; }},
+      mattya: {name: "名菓 ぽんぽこおやじ狭山茶まっちゃ", url: "https://www.ponpoko.co.jp/SHOP/ponpoko_mattya_81216.html", img: {8: "mattya12", 12: "mattya12", 16: "mattyabox"}, cover: false,
+             desc: function(n){ return "抹茶餡 " + n + "個入り・化粧箱"; }, wrap: function(n){ return n === 16 ? "専用の化粧箱にお入れし、黄色の包装紙で包んでお届けします。" : "専用の化粧箱にお入れし、緑色の包装紙で包んでお届けします。"; }},
+      mix: {name: "名菓 ぽんぽこおやじ狭山茶まっちゃみっくす", url: "https://www.ponpoko.co.jp/SHOP/ponpoko_mix_81216.html", img: {8: "mix8", 12: "mix12", 16: "mix16"}, cover: false,
+             desc: function(n){ return "黄身餡" + n / 2 + "個・抹茶餡" + n / 2 + "個・化粧箱"; }, wrap: function(){ return "専用の化粧箱にお入れし、黄色の包装紙で包んでお届けします。"; }}
+    };
+    var P = {8: 1000, 12: 1500, 16: 2000}, BAG = {8: "手提げビニール袋・紙袋（小）・紙袋（大）", 12: "紙袋（小）・紙袋（大）", 16: "紙袋（大）"};
+    var f = "kimi", n = 8, shown = 1000, A = $("#pkA"), B = $("#pkB"), price = $("#pkPrice"), pt = null;
+    function bar(seg){ var on = $('[aria-pressed="true"]', seg), b = $(".bar", seg); b.style.width = on.offsetWidth + "px"; b.style.transform = "translateX(" + on.offsetLeft + "px)"; }
+    function show(){
+      var d = F[f], src = "img/" + d.img[n] + ".webp", alt = d.name + " " + n + "個入り";
+      $("#pkName").textContent = d.name; $("#pkDesc").textContent = d.desc(n); $("#pkWrap").textContent = d.wrap(n);
+      $("#pkBag").innerHTML = "<b>手提げ袋</b>　" + BAG[n] + "から1枚無料";
+      $("#pkGo").href = d.url;
+      if (A.getAttribute("src") !== src){
+        B.onload = function(){ B.onload = null; B.style.opacity = 1; A.style.opacity = 0; var t = A; A = B; B = t; A.alt = alt; B.alt = ""; };
+        B.src = src;
+      }
+      var to = P[n];
+      if (G && !reduce){ var o = {v: shown}; if (pt) pt.kill(); pt = G.to(o, {v: to, duration: .7, ease: "power2.out", onUpdate: function(){ price.textContent = yen(o.v >= to ? to : Math.round(o.v / 10) * 10); }}); }
+      else price.textContent = yen(to);
+      shown = to;
+    }
+    function bind(seg, set){
+      $$("button", seg).forEach(function(b){ b.addEventListener("click", function(){ $$("button", seg).forEach(function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); set(b.getAttribute("data-v")); bar(seg); show(); }); });
+      bar(seg);
+    }
+    bind($("#segF"), function(v){ f = v; });
+    bind($("#segN"), function(v){ n = +v; });
+    addEventListener("resize", function(){ bar($("#segF")); bar($("#segN")); });
+    if (document.fonts) document.fonts.ready.then(function(){ bar($("#segF")); bar($("#segN")); });
+  })();
+
+  /* postage by prefecture */
+  (function(){
+    var R = [
+      [[1088, 1304, 1736], "北海道"],
+      [[764, 980, 1412], "青森県 岩手県 宮城県 秋田県"],
+      [[656, 872, 1304], "山形県 福島県 茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県"],
+      [[696, 872, 1304], "新潟県 富山県 石川県 福井県 山梨県 長野県 岐阜県 静岡県 愛知県 三重県"],
+      [[764, 980, 1412], "滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県"],
+      [[872, 1088, 1520], "鳥取県 島根県 岡山県 広島県 山口県"],
+      [[980, 1196, 1628], "徳島県 香川県 愛媛県 高知県"],
+      [[1088, 1304, 1736], "福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県"],
+      [[1296, 1736, 2816], "沖縄県"]];
+    var ORDER = "北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県 茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県 新潟県 富山県 石川県 福井県 山梨県 長野県 岐阜県 静岡県 愛知県 三重県 滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県 鳥取県 島根県 岡山県 広島県 山口県 徳島県 香川県 愛媛県 高知県 福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県 沖縄県".split(" ");
+    var map = {}; R.forEach(function(r){ r[1].split(" ").forEach(function(p){ map[p] = r[0]; }); });
+    var sel = $("#pref"), spans = $$("#tiers dd span"), now = map["埼玉県"].slice();
+    ORDER.forEach(function(p){ var o = document.createElement("option"); o.textContent = p; o.value = p; if (p === "埼玉県") o.selected = true; sel.appendChild(o); });
+    sel.addEventListener("change", function(){
+      var to = map[sel.value];
+      spans.forEach(function(s, i){
+        if (G && !reduce){ var o = {v: now[i]}; G.to(o, {v: to[i], duration: .6, ease: "power2.out", onUpdate: function(){ s.textContent = yen(o.v); }}); }
+        else s.textContent = yen(to[i]);
+      });
+      now = to.slice();
+    });
+  })();
+
+  tick();
+  addEventListener("load", tick);
+})();
+</script>
+</body>
+</html>
